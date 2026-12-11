@@ -1,0 +1,11 @@
+build/
+dist/
+.build/
+.swiftpm/
+Package.resolved
+.DS_Store
+
+# Never commit keys
+.env
+.env.*
+*.key
